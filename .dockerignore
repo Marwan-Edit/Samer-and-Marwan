@@ -1,0 +1,10 @@
+node_modules
+npm-debug.log
+.env
+uploads/*
+outputs/*
+!uploads/.gitkeep
+!outputs/.gitkeep
+.git
+.gitignore
+README.md

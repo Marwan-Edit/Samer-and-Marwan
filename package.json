@@ -1,0 +1,22 @@
+{
+  "name": "samer-and-marwan-video-studio",
+  "version": "1.5.0",
+  "description": "سامر ومروان (Samer and Marwan) — High-performance Arabic RTL FFmpeg video processing & compression server (S 1.5.0)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "check": "node --check server/index.js && node --check server/ffmpegEngine.js && node --check server/jobQueue.js && node --check server/versionManager.js && node --check server/cleanup.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "multer": "^2.5.0",
+    "uuid": "^11.0.5"
+  }
+}
